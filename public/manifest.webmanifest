@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Goldex Pokédex",
+  "short_name": "Goldex",
+  "description": "A Material 3 inspired Pokémon Pokédex with detailed stats, evolution chains, comparison, favorites, and offline caching.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#7C3AED",
+  "background_color": "#09090D",
+  "categories": ["entertainment", "reference"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

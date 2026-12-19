@@ -1,0 +1,6 @@
+{
+  "name": "Goldex Pokédex",
+  "description": "A Material 3 inspired Pokémon Pokédex featuring all Pokémon, detailed stats, evolution chains, categories, comparison, favorites, and offline caching powered by PokéAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
